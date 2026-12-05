@@ -29,23 +29,20 @@ See [INSTALL.md](INSTALL.md) for the setup instructions, including the prerequis
 
 ## Tested and working
 
-Tested configuration:
+- Laptop: HP EliteBook X G2i
+- Operating system: Fedora 45 KDE
+- Audio hardware: Realtek RT712 and four Texas Instruments TAS2783 SoundWire amplifiers
 
-- **Laptop:** HP EliteBook X G2i
-- **Operating system:** Fedora 45 KDE
-- **Kernel:** `7.3.4-300.fc45.x86_64`
-- **Audio hardware:** Realtek RT712 and four Texas Instruments TAS2783 SoundWire amplifiers
+| Release tag | Tested kernel |
+|---|---|
+| `1.0` | `7.3.4-300.fc45.x86_64` |
+| `1.1` | `7.3.6-300.fc45.x86_64` |
 
-Verified results:
+Speaker playback, left/right stereo, DKMS installation and Secure Boot module signing have been verified on both kernels.
 
-- Speakers working after reboot.
-- Left and right stereo playback working.
-- DKMS installation verified.
-- Secure Boot module signing verified.
+Each release deliberately restricts the DKMS driver to its tested kernel and disables automatic installation on future kernels. This prevents the modified driver from overriding newer kernel versions that may contain different implementations or an upstream fix.
 
-The DKMS configuration deliberately restricts this fix to the tested Fedora kernel `7.3.4-300.fc45.x86_64` and disables automatic installation on future kernels. This prevents the modified driver from overriding newer kernel versions that may have different implementations or already include an upstream fix.
-
-Support for additional kernels can be added after compatibility has been verified.
+Select the release matching your installed kernel. Support for additional kernels can be added after compatibility has been verified.
 
 ## Credits and licence
 
